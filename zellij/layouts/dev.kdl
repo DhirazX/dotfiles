@@ -1,0 +1,10 @@
+// nvim and Claude side by side: zellij --layout dev
+layout {
+    pane split_direction="vertical" {
+        pane command="nvim" size="60%" focus=true close_on_exit=true
+        pane command="claude" close_on_exit=true
+    }
+    pane size=1 borderless=true {
+        plugin location="compact-bar"
+    }
+}

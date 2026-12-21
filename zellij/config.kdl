@@ -1,0 +1,43 @@
+// Ctrl keys go straight to nvim and Claude. Ctrl+g unlocks Zellij's own keys.
+keybinds preset="unlock-first" {
+    shared_among "normal" "locked" {
+        bind "Alt q" { Quit; }
+        bind "Alt d" { Detach; }
+        bind "Alt x" { CloseFocus; }
+
+        bind "Alt t" { NewTab; }
+        bind "Alt 1" { GoToTab 1; }
+        bind "Alt 2" { GoToTab 2; }
+        bind "Alt 3" { GoToTab 3; }
+        bind "Alt 4" { GoToTab 4; }
+        bind "Alt 5" { GoToTab 5; }
+
+        bind "Alt w" {
+            LaunchOrFocusPlugin "session-manager" {
+                floating true
+                move_to_focused_tab true
+            }
+        }
+    }
+}
+
+theme "dracula"
+default_shell "fish"
+default_layout "compact"
+copy_command "wl-copy"
+show_startup_tips false
+scroll_buffer_size 20000
+
+ui {
+    pane_frames {
+        rounded_corners true
+    }
+}
+
+// Shows the available keys after Ctrl+g. F1 toggles it.
+plugins {
+    compact-bar location="zellij:bars" {
+        role "compact-bar"
+        tooltip "F1"
+    }
+}
