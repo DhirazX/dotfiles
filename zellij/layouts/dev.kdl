@@ -7,4 +7,11 @@ layout {
     pane size=1 borderless=true {
         plugin location="compact-bar"
     }
+
+    // Size of the Alt+f floating terminal.
+    swap_floating_layout name="bigger" {
+        floating_panes max_panes=1 {
+            pane x="17%" y="15%" width="66%" height="70%"
+        }
+    }
 }

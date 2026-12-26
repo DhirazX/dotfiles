@@ -89,6 +89,7 @@ return {
       close_if_last_window = true,
       filesystem = {
         window = {
+          width = 30,
           mappings = {
             ['\\'] = 'close_window',
           },

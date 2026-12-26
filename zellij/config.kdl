@@ -23,7 +23,7 @@ keybinds preset="unlock-first" {
 
 theme "dracula"
 default_shell "fish"
-default_layout "compact"
+default_layout "main"
 copy_command "wl-copy"
 show_startup_tips false
 scroll_buffer_size 20000

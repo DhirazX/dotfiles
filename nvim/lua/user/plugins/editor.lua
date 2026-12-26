@@ -4,9 +4,9 @@ return {
     opts = {
       on_space_options = {
         ['expandtab'] = true,
-        ['tabstop'] = 8,
-        ['softtabstop'] = 2,
-        ['shiftwidth'] = 2,
+        ['tabstop'] = 'detected',
+        ['softtabstop'] = 'detected',
+        ['shiftwidth'] = 'detected',
       },
     },
   },
